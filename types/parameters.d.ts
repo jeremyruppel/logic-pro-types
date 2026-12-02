@@ -30,10 +30,6 @@ type Parameter = {
    * Type an integer number to define the number of steps.
    */
   numberOfSteps?: number
-  /**
-   * Type text to create a divider or header in the plug-in UI.
-   */
-  text?: string
 }
 
 type Lin = Parameter & {
