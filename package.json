@@ -24,7 +24,7 @@
     "semi": false
   },
   "devDependencies": {
-    "typedoc": "^0.28.20",
+    "typedoc": "^0.23.25",
     "typescript": "6.0.x"
   }
 }
