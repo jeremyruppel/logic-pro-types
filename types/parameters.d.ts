@@ -49,9 +49,17 @@ type Momentary = Parameter & {
 }
 
 type Menu = Parameter & {
+  type: "menu"
+  /**
+   * The value options
+   */
   valueStrings: string[]
+}
+
+type Checkbox = Parameter & {
+  type: "checkbox"
 }
 
 declare type PluginParameters = PluginParameter[]
 
-declare type PluginParameter = Lin | Log | Momentary | Menu
+declare type PluginParameter = Lin | Log | Momentary | Menu | Checkbox
